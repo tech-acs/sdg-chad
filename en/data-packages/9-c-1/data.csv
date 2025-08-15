@@ -1,0 +1,44 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2001,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",7.7
+2005,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",23.8
+2006,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",24.0
+2010,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",25.2
+2011,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",31.1
+2012,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",84.0
+2013,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",85.0
+2014,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.0
+2015,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.0
+2016,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.0
+2017,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.1
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.1
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.1
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.8
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_2GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",86.9
+2014,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",11.2
+2015,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",13.0
+2016,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",22.01
+2017,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",32.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",42.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",43.0
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",48.0
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",59.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",68.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_3GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",75.4
+2014,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",8.6
+2015,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",8.6
+2016,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",8.6
+2017,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",9.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",12.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",19.3
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",21.8
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",22.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",36.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_4GNTWK,148,PT,2025-03-06T00:00:00,2023,"Nous avons pris simplement le Max(Operateur1, Opérateur2).",44.3
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_5GNTWK,148,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_5GNTWK,148,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_5GNTWK,148,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_5GNTWK,148,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_5GNTWK,148,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_MOB_5GNTWK,148,PT,2025-03-08T00:00:00,2023,Data not available,0.0

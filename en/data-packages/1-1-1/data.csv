@@ -1,0 +1,31 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2003,A,0,2021,"Accessed June 5, 2025. Based on data from EHCVM. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,None,None,PT,2025-08-11T00:00:00,2022,66.7
+2011,A,0,2021,"Accessed June 5, 2025. Based on data from EHCVM. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,None,None,PT,2025-08-11T00:00:00,2022,45.2
+2018,A,0,2021,"Accessed June 5, 2025. Based on data from EHCVM. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,None,None,PT,2025-08-11T00:00:00,2022,41.9
+2022,A,0,2021,"Accessed June 5, 2025. Based on data from EHCVM. Estimated from unit-record consumption data. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,None,None,PT,2025-08-11T00:00:00,2022,39.5
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,None,R,PT,2025-08-11T00:00:00,2018,51.09643
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,None,U,PT,2025-08-11T00:00:00,2018,13.2344
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,Y_GE65,None,PT,2025-08-11T00:00:00,2018,29.46461
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,Y0T14,None,PT,2025-08-11T00:00:00,2018,47.22296
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,None,Y15T64,None,PT,2025-08-11T00:00:00,2018,36.12834
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,F,None,None,PT,2025-08-11T00:00:00,2018,42.11543
+2018,A,0,2021,"Accessed June 5, 2025. Survey name: EHCVM. Uses a consumption aggregate, which is not spatially deflated. Defined as the percentage of the population living on less than $3.00 a day at 2021 international prices.","Poverty and Inequality Portal, World Bank",SI_POV_DAY1,148,M,None,None,PT,2025-08-11T00:00:00,2018,41.58828
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,56.34
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,34.97
+2022,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,29.42
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y_GE25,None,PT,2025-03-15T00:00:00,2011,55.94
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y_GE25,None,PT,2025-03-15T00:00:00,2011,33.79
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y15T24,None,PT,2025-03-15T00:00:00,2011,57.48
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,None,Y15T24,None,PT,2025-03-15T00:00:00,2011,38.49
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,F,Y_GE15,None,PT,2025-03-15T00:00:00,2011,56.94
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,F,Y_GE15,None,PT,2025-03-15T00:00:00,2011,34.89
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,F,Y_GE25,None,PT,2025-03-15T00:00:00,2011,56.98
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,F,Y_GE25,None,PT,2025-03-15T00:00:00,2011,34.0
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,F,Y15T24,None,PT,2025-03-15T00:00:00,2011,56.85
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,F,Y15T24,None,PT,2025-03-15T00:00:00,2011,37.24
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,M,Y_GE15,None,PT,2025-03-15T00:00:00,2011,55.86
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,M,Y_GE15,None,PT,2025-03-15T00:00:00,2011,35.02
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,M,Y_GE25,None,PT,2025-03-15T00:00:00,2011,55.17
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,M,Y_GE25,None,PT,2025-03-15T00:00:00,2011,33.65
+2003,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,M,Y15T24,None,PT,2025-03-15T00:00:00,2011,58.07
+2011,A,0,,,"ILO modelled estimates, Nov. 2024",SI_POV_EMP1,148,M,Y15T24,None,PT,2025-03-15T00:00:00,2011,39.59

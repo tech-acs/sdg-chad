@@ -1,0 +1,89 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0025
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00269
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.12387
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.14726
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.10729
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0714
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0774
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.03391
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00212
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00207
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00041
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03391
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00212
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00207
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00041
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,148,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2009,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,297.0
+2010,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,331.0
+2011,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,15799.0
+2012,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,19454.0
+2013,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,14689.0
+2014,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,10131.0
+2015,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,11337.0
+2016,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,5126.0
+2017,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,331.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,334.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,68.0
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,0.0
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,0.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,0.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,None,NUMBER,2025-03-24T00:00:00,2023,Le réseau est à l'arrêt,0.0
+2011,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2012,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2013,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2016,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,5126.0
+2017,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,331.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,334.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,68.0
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2011,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2012,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2013,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2011,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2012,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2013,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2018,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2019,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2020,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2021,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2022,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2023,A,0,Autorité de Régulation des Communications Électroniques et des Postes,IT_NET_BBNDN,148,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0

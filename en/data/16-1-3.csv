@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_VOV_PHY_ASLT,148,F,PT,2025-03-26T00:00:00,2019,2.19
+2019,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_VOV_PHY_ASLT,148,M,PT,2025-03-26T00:00:00,2019,1.26
+2019,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_VOV_PHYL,148,F,PT,2025-03-26T00:00:00,2019,4.3
+2019,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_VOV_PHYL,148,M,PT,2025-03-26T00:00:00,2019,4.59
+2019,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_VOV_ROBB,148,F,PT,2025-03-26T00:00:00,2019,2.97
+2019,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_VOV_ROBB,148,M,PT,2025-03-26T00:00:00,2019,3.67
